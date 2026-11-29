@@ -1,186 +1,288 @@
+ <div align="center">
 
-# 🌐 VERBA – Multilingual Translator with RAG
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090B2B,35:30206B,70:713D9C,100:C06BCB&text=VERBA&fontSize=80&fontColor=FFFFFF&fontAlignY=40&desc=CONNECTING%20LANGUAGES%20%7C%20CONNECTING%20PEOPLE&descAlignY=62&descSize=15&animation=fadeIn" width="100%" alt="VERBA – Connecting Languages, Connecting People" />
 
-### Connecting Languages, Connecting People
+<br/>
 
-VERBA is an AI-powered multilingual translation platform designed to help people communicate across different languages. It uses Meta AI's **NLLB-200 Distilled 600M** pretrained translation model and Retrieval-Augmented Generation (RAG) to improve translation consistency through verified terminology and stored translations.
+### 🌍 नमस्ते · Hello · Hola · Bonjour · こんにちは · 안녕하세요
 
-## 🚀 Project Overview
+**ONE WORLD. MANY LANGUAGES. ENDLESS CONNECTIONS.**
 
-VERBA combines multilingual machine translation with a Retrieval-Augmented Generation (RAG) system. It uses a vector database to retrieve relevant glossary terms, previously verified translations, and reference documents before generating translations.
+<br/>
 
-The project aims to support communication across Indian and international languages, with particular interest in local terminology relevant to Palghar district, Maharashtra.
+<img src="https://img.shields.io/badge/PROJECT-VERBA%202.0-7554C8?style=for-the-badge&labelColor=171638" />
+<img src="https://img.shields.io/badge/AI-NLLB--200-9B72CF?style=for-the-badge&labelColor=171638" />
+<img src="https://img.shields.io/badge/RAG-CHROMADB-BA83D9?style=for-the-badge&labelColor=171638" />
+<img src="https://img.shields.io/badge/INTERFACE-GRADIO-DBA6F0?style=for-the-badge&labelColor=171638" />
 
-## ✨ Features
+</div>
 
-- **Multilingual Translation:** Supports 22 language options.
-- **AI Translation Engine:** Uses Meta AI's NLLB-200 Distilled 600M model.
-- **RAG Integration:** Retrieves relevant information before translation.
-- **Vector Database:** Uses ChromaDB to store and retrieve language information.
-- **Smart Glossary:** Maintains approved translations for important terms and local names.
-- **Translation Memory:** Stores verified translations for future reuse.
-- **PDF and TXT Support:** Loads reference documents into the knowledge base.
-- **Term Protection:** Protects verified glossary terms during translation.
-- **Language Swapping:** Easily switches source and target languages.
-- **Translation Benchmarking:** Measures translation speed and performance.
-- **Interactive Interface:** Built using Gradio.
+---
 
-## 🌍 Supported Languages
+## ◈ THE IDEA
 
-VERBA currently provides 22 language options:
+**VERBA** is an academic multilingual translation prototype designed to make communication across languages easier.
 
-**Indian Languages**
+Powered by Meta AI's **NLLB-200 Distilled 600M** model, VERBA translates text across 22 configured language options.
 
-- English
-- Hindi
-- Marathi
-- Gujarati
-- Bengali
-- Tamil
-- Telugu
-- Punjabi
-- Kannada
-- Malayalam
-- Urdu
+It also integrates **Retrieval-Augmented Generation (RAG)** with ChromaDB to retrieve similar translation examples from configured datasets.
 
-**Asian Languages**
+> Different languages. One connected world.
 
-- Japanese
-- Chinese
-- Korean
-- Thai
-- Indonesian
+---
 
-**European Languages**
+## ✦ WHAT MAKES VERBA DIFFERENT?
 
-- Spanish
-- French
-- German
-- Italian
-- Portuguese
-- Russian
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🛠️ Technologies Used
+### 🌍 Multilingual Translation
 
-| Technology                | Purpose                           |
-| ------------------------- | --------------------------------- |
-| Python                    | Main programming language         |
-| PyTorch                   | Deep learning framework           |
-| Hugging Face Transformers | Pretrained translation model      |
-| NLLB-200                  | Multilingual translation          |
-| Gradio                    | User interface                    |
-| LangChain                 | RAG integration                   |
-| ChromaDB                  | Vector database                   |
-| Sentence Transformers     | Text embeddings                   |
-| MiniLM                    | Semantic similarity and retrieval |
-| PyPDF                     | PDF text extraction               |
-| Google Colab              | Development environment           |
-| Google Drive              | Model and database storage        |
+Translate text between 22 configured language options.
 
-## 🧠 How VERBA Works
+</td>
+<td width="50%" valign="top">
 
-1. **User Input:** Enter text and select source and target languages.
-2. **RAG Retrieval:** Search the vector database for relevant glossary terms, translation memory, and reference information.
-3. **Term Protection:** Protect approved glossary terms using placeholders.
-4. **Translation:** The NLLB-200 model generates the translation.
-5. **Term Restoration:** Restore the approved translations into the generated result.
-6. **Translation Memory:** Save verified translations for future use.
-7. **Output:** Display the final translated text.
+### 🧠 NLLB-200 Model
 
-## 🗂️ RAG Knowledge Base
+Uses Meta AI's pretrained multilingual translation model.
 
-VERBA uses three main types of knowledge sources:
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- `glossary.csv` – Stores approved translations of important terms.
-- `translation_memory.csv` – Stores previously verified sentence translations.
-- `knowledge_base/` – Contains reference documents in TXT and PDF formats.
+### 🔎 RAG Retrieval
 
-The system uses **ChromaDB** with the `all-MiniLM-L6-v2` embedding model for semantic retrieval.
+Find similar translation examples using ChromaDB vector search.
 
-## ⚙️ Installation and Setup
+</td>
+<td width="50%" valign="top">
 
-VERBA is developed in Google Colab.
+### 📚 Translation References
 
-### Step 1: Open the Notebook
+View retrieved source sentences and their corresponding translations.
 
-Upload and open `DEVELOPING_VERBA_with_RAG.ipynb` in Google Colab.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Step 2: Install Dependencies
+### 🔄 Language Swap
 
-Run the installation cells in the notebook.
+Switch source and target languages through the interface.
 
-```python
-%pip install -q "transformers<5" sentencepiece accelerate gradio
+</td>
+<td width="50%" valign="top">
+
+### ⚡ GPU / CPU Support
+
+Automatically selects CUDA when available, otherwise uses CPU.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌐 EXPLORE THE LANGUAGE UNIVERSE
+
+VERBA currently provides 22 configured language options.
+
+| 🌏 Category | Languages |
+|:---|:---|
+| 🇮🇳 Indian | English, Hindi, Marathi, Gujarati, Bengali, Tamil, Telugu, Punjabi, Kannada, Malayalam, Urdu |
+| 🌸 Asian | Japanese, Chinese, Korean, Thai, Indonesian |
+| 🌍 European | Spanish, French, German, Italian, Portuguese, Russian |
+
+---
+
+## 🪐 HOW VERBA WORKS
+
+<div align="center">
+
+```mermaid
+flowchart TD
+    A["✍️ Enter Text"] --> B["🌐 Select Languages"]
+    B --> C["🔎 RAG Retrieval"]
+    C --> D["📚 ChromaDB Vector Search"]
+    D --> E["📖 Similar Translation References"]
+    E --> F{"Exact Dataset Match?"}
+    F -->|Yes| G["Verified Dataset Translation"]
+    F -->|No| H["🤖 NLLB-200 Translation"]
+    G --> I["✨ Display Translation"]
+    H --> I
+    I --> J["📋 Show Retrieved References"]
+
+    style A fill:#30206B,color:#fff
+    style B fill:#493080,color:#fff
+    style C fill:#65409A,color:#fff
+    style D fill:#7554C8,color:#fff
+    style E fill:#8658AD,color:#fff
+    style F fill:#9B72CF,color:#fff
+    style G fill:#493080,color:#fff
+    style H fill:#65409A,color:#fff
+    style I fill:#7554C8,color:#fff
+    style J fill:#30206B,color:#fff
 ```
 
-Install RAG dependencies:
+</div>
 
-```python
-%pip install -q langchain-core langchain-chroma langchain-text-splitters chromadb pypdf sentence-transformers "transformers<5" "huggingface-hub<1.0"
+### Translation logic
+
+1. The user enters text and selects source and target languages.
+2. VERBA searches the configured translation dataset using ChromaDB.
+3. Similar translation references are retrieved.
+4. If an exact normalized source-text match exists, its stored translation is reused.
+5. Otherwise, NLLB-200 generates the translation.
+6. The result and retrieved references are displayed in the interface.
+
+<sub>Note: Retrieved examples are displayed as references. They are not injected into NLLB as natural-language prompts.</sub>
+
+---
+
+## ⚙️ TECHNOLOGY CONSTELLATION
+
+<div align="center">
+
+| Technology | Purpose |
+|:---|:---|
+| Python | Core programming |
+| PyTorch | Model execution |
+| Hugging Face Transformers | Model loading and inference |
+| NLLB-200 Distilled 600M | Translation engine |
+| Gradio | Interactive interface |
+| ChromaDB | Vector database |
+| Sentence Transformers | Text embeddings |
+| Pandas | Dataset processing |
+| SentencePiece | Tokenization |
+| Google Colab | Development environment |
+
+</div>
+
+---
+
+## 🔬 THE TECHNOLOGY BEHIND THE TRANSLATION
+
+<details>
+<summary><b>🤖 NLLB-200 Distilled 600M</b></summary>
+
+VERBA uses Meta AI's `facebook/nllb-200-distilled-600M` pretrained sequence-to-sequence translation model.
+
+The notebook loads the tokenizer and model through Hugging Face Transformers and runs inference using PyTorch.
+
+</details>
+
+<details>
+<summary><b>🔎 Retrieval-Augmented Generation (RAG)</b></summary>
+
+VERBA uses ChromaDB to store and retrieve translation examples.
+
+- Translation datasets are loaded from configured CSV files.
+- Sentence Transformers generate text embeddings.
+- ChromaDB stores source sentences and translation metadata.
+- Similar examples are retrieved according to the selected language pair.
+
+</details>
+
+<details>
+<summary><b>⚡ Hardware Execution</b></summary>
+
+The notebook checks hardware availability and selects:
+
+- CUDA when a compatible GPU is available.
+- CPU when GPU execution is unavailable.
+
+</details>
+
+---
+
+## 🚀 GETTING STARTED
+
+VERBA is implemented as a Google Colab notebook.
+
+### 01 — Open the notebook
+
+Open `VERBA_NLLB_RAG_Integration.ipynb` using Google Colab.
+
+### 02 — Select a runtime
+
+For faster model execution, select a GPU runtime if available.
+
+### 03 — Install dependencies
+
+Run the installation cell:
+
+```bash
+pip install -q "transformers<5" sentencepiece accelerate gradio chromadb sentence-transformers pandas
 ```
 
-### Step 3: Connect Google Drive
+### 04 — Connect Google Drive
 
-Run the Google Drive mounting cell and allow access to your Google account.
+Run the notebook's Google Drive mounting cell and allow access when prompted.
 
-### Step 4: Load the Translation Model
+### 05 — Execute notebook cells
 
-The notebook downloads and loads:
+Run the cells in order to install dependencies, load the model, configure RAG datasets, build the vector database and launch the Gradio interface.
 
-`facebook/nllb-200-distilled-600M`
+### 06 — Configure translation datasets
 
-### Step 5: Execute the Notebook
+Set `RAG_DATASET_CONFIG` to your CSV dataset files.
 
-Run the notebook cells in their original order to:
+Each configured dataset requires the appropriate source and target columns and language-pair settings.
 
-- Load the translation model.
-- Configure supported languages.
-- Initialize the RAG system.
-- Build the ChromaDB vector stores.
-- Start the translation interface.
+### 07 — Start translating
 
-### Step 6: Launch VERBA
+Enter your text, select the source and target languages, and click **Translate Now**.
 
-Run the final Gradio application cell to launch the translator interface.
+---
 
-## 📊 Performance Evaluation
+## 📂 PROJECT STRUCTURE
 
-VERBA includes a translation benchmark to evaluate:
+```text
+VERBA/
+│
+└── VERBA_NLLB_RAG_Integration.ipynb
+```
 
-- Average translation time.
-- Median translation time.
-- Fastest translation.
-- Slowest translation.
-- Language-wise average latency.
-- Peak GPU memory usage when CUDA is available.
+The notebook contains the model setup, language configuration, dataset indexing, retrieval functions, translation wrapper and Gradio interface.
 
-The benchmark results are saved as a CSV report in Google Drive.
+---
 
-## 🎯 Project Objective
+## ⚠️ IMPORTANT NOTES
 
-The main objective of VERBA is to make multilingual communication easier by combining pretrained translation technology with a retrieval-based knowledge system.
+- VERBA is an academic translation prototype.
+- RAG functionality depends on correctly configured and indexed translation datasets.
+- Similarity retrieval does not guarantee translation correctness.
+- Exact-match dataset reuse and NLLB-generated translation are separate operations.
+- Translation quality can vary across languages and contexts.
+- Verify translations before using them in important communication.
 
-The project also explores how verified local terminology and translation memory can improve consistency for regional communication, particularly in areas such as Palghar district.
+---
 
-## 🔮 Future Scope
+## 🔭 WHAT'S NEXT?
 
-- Add verified Warli and Kokna language datasets.
-- Improve translation quality using locally collected parallel datasets.
-- Expand the regional terminology database.
-- Add more regional languages.
-- Improve translation accuracy through human verification.
-- Develop a standalone web application.
+Some possible directions for future development:
 
-## ⚠️ Disclaimer
+- Expand verified regional-language datasets.
+- Improve translation consistency with larger datasets.
+- Add translation history and export functionality.
+- Explore additional language support.
+- Develop a standalone application.
 
-VERBA is an academic translation prototype. Its translations may contain errors, particularly for regional languages and specialized terminology. Important translations should be checked by fluent speakers or qualified reviewers.
+---
 
-## 👩‍💻 Project Information
+<div align="center">
 
-**Project Name:** VERBA  
-**Project Type:** Multilingual Translation System  
-**Core Technology:** NLLB-200 + RAG + ChromaDB  
-**Development Environment:** Google Colab  
-**Interface:** Gradio
+## ✦ WORDS CONNECT WORLDS ✦
 
-### Connecting Languages, Connecting People 🌐
+### भाषा अलग, भावना एक।
+
+**Different scripts. Different voices. One connected world.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:713D9C,50:30206B,100:090B2B&height=130&section=footer" width="100%" alt="VERBA purple galaxy footer" />
+
+</div>
